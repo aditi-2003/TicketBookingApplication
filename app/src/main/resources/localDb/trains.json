@@ -1,0 +1,49 @@
+[
+  {
+    "trainId": "TR001",
+    "trainNo": "12951",
+    "seats": [
+      [1, 0, 1, 1, 0],
+      [1, 1, 1, 0, 0],
+      [0, 0, 1, 1, 1]
+    ],
+    "stationTimes": {
+      "Delhi": "09:00:00",
+      "Agra": "11:00:00",
+      "Jaipur": "15:00:00",
+      "Mumbai": "20:30:00"
+    },
+    "stations": ["Delhi", "Agra", "Jaipur", "Mumbai"]
+  },
+  {
+    "trainId": "TR002",
+    "trainNo": "12230",
+    "seats": [
+      [1, 1, 0, 0, 1],
+      [0, 1, 1, 1, 0],
+      [1, 0, 0, 1, 1]
+    ],
+    "stationTimes": {
+      "Lucknow": "06:30:00",
+      "Unnao": "07:15:00",
+      "Kanpur": "08:00:00",
+      "Allahabad": "10:30:00"
+    },
+    "stations": ["Lucknow", "Unnao", "Kanpur", "Allahabad"]
+  },
+  {
+    "trainId": "TR003",
+    "trainNo": "22418",
+    "seats": [
+      [0, 1, 1, 0, 1],
+      [1, 1, 0, 1, 0]
+    ],
+    "stationTimes": {
+      "Chennai": "05:00:00",
+      "Vellore": "06:45:00",
+      "Bangalore": "10:30:00",
+      "Mysore": "12:15:00"
+    },
+    "stations": ["Chennai", "Vellore", "Bangalore", "Mysore"]
+  }
+]
